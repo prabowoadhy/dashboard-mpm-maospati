@@ -1,5 +1,5 @@
 {
- "generated": "26 November 2026 11:54 WIB",
+ "generated": "27 November 2026 11:55 WIB",
  "folders": [
   {
    "slug": "smd-mmd",
@@ -111,7 +111,7 @@
    "subfolder": 0,
    "adaData": true,
    "jenis": "kalender",
-   "keterangan": "3 agenda 30 hari ke depan"
+   "keterangan": "2 agenda 30 hari ke depan"
   }
  ]
 }
