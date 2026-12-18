@@ -1,5 +1,5 @@
 {
- "generated": "17 Desember 2026 10:09 WIB",
+ "generated": "18 Desember 2026 09:02 WIB",
  "folders": [
   {
    "slug": "smd-mmd",
@@ -8,7 +8,7 @@
    "deskripsi": "Data SMD/MMD, analisa hasil & rekap per desa",
    "id": "1GvbF6KR_MXwwyOlLInTzMxTab3rYw7Fz",
    "url": "https://drive.google.com/drive/folders/1GvbF6KR_MXwwyOlLInTzMxTab3rYw7Fz",
-   "berkas": 47,
+   "berkas": 48,
    "subfolder": 11,
    "adaData": true
   },
@@ -52,9 +52,9 @@
    "deskripsi": "Foto & berkas dokumentasi kegiatan",
    "id": "1AfusP3TNvnC54SPrRWWxI6twW6G8ASWF",
    "url": "https://drive.google.com/drive/folders/1AfusP3TNvnC54SPrRWWxI6twW6G8ASWF",
-   "berkas": 0,
-   "subfolder": 0,
-   "adaData": false
+   "berkas": 4,
+   "subfolder": 2,
+   "adaData": true
   },
   {
    "slug": "data-posyandu",
@@ -107,11 +107,11 @@
    "deskripsi": "Kalender kegiatan Promkes - agenda SMD/MMD, posyandu, dan penyuluhan",
    "id": "",
    "url": "https://calendar.google.com/calendar/embed?src=dhellayaamanda2%40gmail.com&ctz=Asia%2FJakarta&hl=id&mode=MONTH&showTitle=0&showPrint=0&showTz=0&showCalendars=0&showTabs=1",
-   "berkas": 52,
+   "berkas": 76,
    "subfolder": 0,
    "adaData": true,
    "jenis": "kalender",
-   "keterangan": "0 agenda 30 hari ke depan"
+   "keterangan": "6 agenda 30 hari ke depan"
   }
  ]
 }
